@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hassane7toure-hub.github.io/Recap_Siteweb/sitemap.xml
